@@ -2,10 +2,10 @@
 
 These instructions assume a basic knowledge of Linux/Unix and command-line tools.
 
-open890 is currently supported under Linux, or Linux-like operating systems like MacOS. You can also run it
+open890 is currently supported under Linux, or Linux-like operating systems like MacOS. You can also follow these instructions
 in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed - much of this project was written under WSL.
 
-If you are on Windows and do _not_ have WSL installed, you can still compile the app, assuming you have the Windows versions of Elixir and NodeJS installed. See [Developing on Windows](Developing-On-Windows) for more information.
+**If you are on Windows and do _not_ have WSL installed, you can still compile the app, assuming you have the Windows versions of Elixir and NodeJS installed. See [Developing on Windows](Developing-On-Windows) for more information.**
 
 You will need Elixir (and thus, Erlang) and NodeJS installed, particularly if you are either developing features for open890, or using a non-binary (e.g. source) release.
 
