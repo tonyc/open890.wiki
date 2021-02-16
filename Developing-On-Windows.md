@@ -27,4 +27,4 @@ v14.15.4
 
 If any of the commands are not found, you will need to follow the instructions for the various projects to add them to the system `$PATH`.
 
-Continue on from the [Compiling the App](Installing-From-Source#compile-the-app) step on the wiki.
+Continue on from the [Compile the App](Installing-From-Source#compile-the-app) step on the wiki.
