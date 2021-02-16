@@ -1,4 +1,6 @@
-If you are on Windows and do not have WSL installed, you can still develop and compile the app.
+If you are on Windows and have WSL installed, follow [Installing From Source](Installing-From-Source).
+
+**If you do not have WSL installed, follow these instructions:**
 
 * Download and install [git for Windows](https://git-scm.com/download/win). The exact version does not matter.
 
