@@ -2,14 +2,14 @@
 
 These instructions assume a basic knowledge of Linux/Unix and command-line tools.
 
-open890 is currently supported under Linux, or Linux-like operating systems. You can also run it
+open890 is currently supported under Linux, or Linux-like operating systems like MacOS. You can also run it
 in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed - much of this project was written under WSL.
 
-You will need Elixir (and thus, Erlang) and NodeJS installed, particularly if you are either
-developing features for open890, or using a non-binary (e.g. source) release.
+If you are on Windows and do _not_ have WSL installed, you can still compile the app, assuming you have the Windows versions of Elixir and NodeJS installed. See [Developing on Windows](Developing-On-Windows) for more information.
 
-Using a tool like [asdf](https://asdf-vm.com/) is recommended
-to manage the various versions of the development dependencies.
+You will need Elixir (and thus, Erlang) and NodeJS installed, particularly if you are either developing features for open890, or using a non-binary (e.g. source) release.
+
+Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the various versions of the development dependencies.
 
 ### Using asdf
 
@@ -51,4 +51,4 @@ Now you can visit [`http://localhost:4000`](http://localhost:4000) from your bro
 
 ## Stopping your server
 
-Type `^c^c` (aka: ctrl-c twice)
+Type `^C^C` (aka: ctrl-c twice)
