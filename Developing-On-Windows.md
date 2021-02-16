@@ -4,7 +4,7 @@ If you are on Windows and do not have WSL installed, you can still develop and c
 
 * Download the Elixir for Windows webinstaller [from here](https://github.com/elixir-lang/elixir-windows-setup/releases/download/v2.1/elixir-websetup.exe)
 
-* Run the installer, and choose the version of Elixir listed in the [.tool-versions](.tool-versions) file in the main repository.
+* Run the installer, and choose the version of Elixir listed in the `.tool-versions` file in the main repository.
 
 * Likewise, [download and install Node.JS for Windows](https://nodejs.org/en/download/). Again, try to match the version listed in `.tool-versions`.
 
