@@ -33,6 +33,7 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
 ## Clone this repository
 
         git clone https://github.com/tonyc/open890.git
+        cd open890
   
 ## Compile the app
 
