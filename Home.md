@@ -1,10 +1,8 @@
-# open890 Wiki
-
-## Developing
+# Developing
 
 * [Installing From Source](Installing-From-Source)
 * [Developing on Windows](Developing-On-Windows)
 
-## Running
+# Running
 
 * TBD
