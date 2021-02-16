@@ -31,7 +31,10 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
 
   * The Erlang install will take a very long time on a Raspberry Pi. You may also see scary-looking messages during the Erlang install that says something like "fop is missing" or "documentation cannot be built" - this is OK.       
   * Once everything has installed, you should be able to run `elixir --version` and also `npm --version`
-  * Clone this repository
+
+## Clone this repository
+
+        git clone https://github.com/tonyc/open890.git
   
 ## Compile the app
 
