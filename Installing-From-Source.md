@@ -1,5 +1,3 @@
-# Installing From Source
-
 These instructions assume a basic knowledge of Linux/Unix and command-line tools.
 
 open890 is currently supported under Linux, or Linux-like operating systems like MacOS. You can also follow these instructions
