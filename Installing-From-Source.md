@@ -34,6 +34,19 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
 
         git clone https://github.com/tonyc/open890.git
         cd open890
+
+### Optional: Check out the `develop` branch
+
+There are two main branches in the repository: `main` and `develop`
+
+* `main` can be interpreted as "stable", but unreleased. Code that lands in main is next in line for a release. This is the default branch you get when cloning the repository.
+
+* `develop` should be considered "unstable". Things may break, things may change around rapidly, etc.
+
+To check out the `develop` branch:
+
+        git checkout develop
+
   
 ## Compile the app
 
