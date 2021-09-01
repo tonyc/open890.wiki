@@ -29,26 +29,28 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
         asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
         asdf plugin-add elixir https://github.com/asdf-vm/asdf-elixir.git
         asdf plugin-add nodejs https://github.com/asdf-vm/asdf-nodejs.git
-  
-  * Install the specific versions listed in the `.tool-versions` file:
  
-        bash -c '${ASDF_DATA_DIR:=$HOME/.asdf}/plugins/nodejs/bin/import-release-team-keyring'
+ * Add the NodeJS keyring:
+
+        bash -c '${ASDF_DATA_DIR:=$HOME/.asdf}/plugins/nodejs/bin/import-release-team-keyring'  
+
+  * Install the specific versions listed in the `.tool-versions` file:
+
         asdf install
 
   * The Erlang install will take a very long time on a Raspberry Pi. You may also see scary-looking messages during the Erlang install that says something like "fop is missing" or "documentation cannot be built" - this is OK.       
   * Once everything has installed, you should have the following versions installed (per .tool-versions):
 
-```
-$ elixir --version
-Erlang/OTP 23 ....
-Elixir 1.11.3 ...
+        $ elixir --version
+        Erlang/OTP 23 ....
+        Elixir 1.11.3 ...
+        
+        $ node --version
+        v14.15.4
+        
+        $ npm --version
+        6.14.10
 
-$ node --version
-v14.15.4
-
-$ npm --version
-6.14.10
-```
 
 Please note that if you have incorrect versions installed, you may run into installation problems not covered by this guide. In particular, having the incorrect version of npm installed may affect the javascript/css dependencies and build process.
 
