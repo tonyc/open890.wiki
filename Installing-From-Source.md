@@ -11,7 +11,7 @@ You will need Elixir (and thus, Erlang) and NodeJS installed, particularly if yo
 
 Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the various versions of the development dependencies.
 
-### Development Prerequsites
+## Development Prerequsites
 
   * Raspberry Pi users may need to install the following packages:
   
@@ -21,9 +21,29 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
 
         sudo yum install autoconf openssl-devel ncurses-devel
 
-### Using asdf
+## Clone the repository
 
-  * [Install asdf](https://asdf-vm.com/#/core-manage-asdf?id=install)
+        git clone https://github.com/tonyc/open890.git
+        cd open890
+
+## Optional: Check out the `develop` branch
+
+There are two main branches in the repository: `main` and `develop`
+
+* `main` can be interpreted as "stable", but unreleased. Code that lands in main is next in line for a release. This is the default branch you get when cloning the repository.
+
+* `develop` should be considered "unstable". Things may break, things may change around rapidly, etc.
+
+To check out the `develop` branch:
+
+        git checkout develop
+
+
+## Using asdf
+
+asdf is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
+
+  * [Install asdf](https://asdf-vm.com/)
   * Install erlang, elixir and nodeJS plugins
 
         asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
@@ -53,23 +73,6 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
 
 
 Please note that if you have incorrect versions installed, you may run into installation problems not covered by this guide. In particular, having the incorrect version of npm installed may affect the javascript/css dependencies and build process.
-
-## Clone this repository
-
-        git clone https://github.com/tonyc/open890.git
-        cd open890
-
-### Optional: Check out the `develop` branch
-
-There are two main branches in the repository: `main` and `develop`
-
-* `main` can be interpreted as "stable", but unreleased. Code that lands in main is next in line for a release. This is the default branch you get when cloning the repository.
-
-* `develop` should be considered "unstable". Things may break, things may change around rapidly, etc.
-
-To check out the `develop` branch:
-
-        git checkout develop
 
   
 ## Compile the app
