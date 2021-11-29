@@ -13,7 +13,7 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
 
   * Raspberry Pi users may need to install the following packages:
   
-        sudo apt -y install autoconf libssl-dev libncurses5-dev
+        sudo apt -y install autoconf libssl-dev libncurses5-dev zip unzip build-essential python2
 
   * Fedora/Red Hat users will need to install the following packages:
 
