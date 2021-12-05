@@ -15,9 +15,9 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
   
         sudo apt -y install autoconf libssl-dev libncurses5-dev zip unzip
 
-  * Fedora/Red Hat users will need to install the following packages:
+  * Fedora Red Hat users will need to install the following packages:
 
-        sudo yum install autoconf openssl-devel ncurses-devel
+        sudo yum install autoconf openssl-devel ncurses-devel automake
 
 ## Clone the repository
 
