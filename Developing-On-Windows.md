@@ -8,9 +8,9 @@ If you are on Windows and have WSL installed, follow [Installing From Source](In
 
 * Run the installer, and choose the version of Elixir listed in the `.tool-versions` file in the main repository.
 
-* Likewise, [download and install Node.JS for Windows](https://nodejs.org/en/download/). Again, try to match the version listed in `.tool-versions`.
+Once everything has been installed, open a command prompt and make sure you can run these commands.
 
-Once everything has been installed, open a command prompt and make sure you can run these commands:
+**Note that the specific versions may be different than are listed here. The important thing is that they match what is in your `.tool-versions` file.**
 
 ```
 C:\>git --version
@@ -21,8 +21,6 @@ Erlang/OTP 21 [erts-10.3] [64-bit] [smp:12:12] [ds:12:12:10] [async-threads:1]
 
 Elixir 1.11.3 (compiled with Erlang/OTP 21)
 
-C:\>node --version
-v14.15.4
 ```
 
 If any of the commands are not found, you will need to follow the instructions for the various projects to add them to the system `$PATH`.
