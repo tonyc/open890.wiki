@@ -17,7 +17,7 @@ Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the vari
 
   * Fedora Red Hat users will need to install the following packages:
 
-        sudo yum install autoconf openssl-devel ncurses-devel automake
+        sudo yum install autoconf openssl-devel ncurses-devel automake inotify-tools
 
 ## Clone the repository
 
