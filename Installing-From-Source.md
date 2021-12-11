@@ -74,15 +74,15 @@ If you have incorrect versions installed, you may run into installation problems
 
 First-time users may need to answer `Y` to a couple of prompts
 
-    $ mix do deps.get, compile
+    mix do deps.get, compile
 
 ## Install Node/Yarn dependencies:
 
-    $ yarn install --cwd assets/
+    yarn install --cwd assets/
 
 ## Start your server:
 
-    $ mix phx.server
+    mix phx.server
 
 You can now visit [`http://localhost:4000`](http://localhost:4000) from your browser.
 
