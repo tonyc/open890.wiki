@@ -32,12 +32,12 @@ To check out the `develop` branch:
         git checkout develop
 
 
-## Using asdf
+## Installing Development Tools
 
 [asdf](https://asdf-vm.com/) is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
 
-  * [Install asdf](https://asdf-vm.com/)
-  * Install required asdf plugins:
+  * [Install asdf following these instructions](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies)
+  * Install asdf plugins required by open890:
 
         asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
         asdf plugin-add elixir https://github.com/asdf-vm/asdf-elixir.git
