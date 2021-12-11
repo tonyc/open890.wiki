@@ -36,53 +36,17 @@ To check out the `develop` branch:
 [asdf](https://asdf-vm.com/) is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
 
   * [Install asdf following these instructions](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies)
-  * Install asdf plugins required by open890:
-
-        asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
-        asdf plugin-add elixir https://github.com/asdf-vm/asdf-elixir.git
-        asdf plugin-add nodejs https://github.com/asdf-vm/asdf-nodejs.git 
-        asdf plugin-add yarn
-
-  * Install the specific versions listed in the `.tool-versions` file:
-
-        asdf install
-
-  * The Erlang install will take a very long time on a Raspberry Pi. You may also see scary-looking messages during the Erlang install that says something like "fop is missing" or "documentation cannot be built" - this is OK.       
-
-  * Once everything has installed, ensure you are running the same versions listed in the `.tool-versions` file. The versions listed below are just examples of output, but make sure the versions correspond with the `.tool-versions` file;
-
-        $ cat .tool-versions
-        elixir 1.12.3-otp-23
-        erlang 23.3.4.6
-        nodejs 14.15.4
-        yarn 1.22.11
-
-        $ elixir --version
-        #...
-        Elixir 1.12.3 (compiled with Erlang/OTP 23)
-
-        $ node --version
-        v14.15.4
-
-        $ yarn --version
-        1.22.11
 
 
-If you have incorrect versions installed, you may run into installation problems not covered by this guide.
+## Build the app and run the local development server:
 
-## Compile the app
+        make up
 
-    mix do deps.get, compile
+This will install all of the required development tools (asdf plugins), compile erlang/elixir, install NodeJS, fetch application dependencies, compile the app, and start the server.
 
-First-time users may need to answer `Y` to a couple of prompts.
+The Erlang install will take a very long time on a Raspberry Pi. You may also see scary-looking messages during the Erlang install that says something like "fop is missing" or "documentation cannot be built" - this is OK.
 
-## Install Node/Yarn dependencies
-
-    yarn install --cwd assets/
-
-## Start your server
-
-    mix phx.server
+If you are updating a local code checkout, it may be useful to run `make clean` after fetching the latest code, and then running `make up`. If you don't want to run the server for some reason, you can just run `make`, although this is less useful.
 
 You can now visit [`http://localhost:4000`](http://localhost:4000) from your browser.
 
