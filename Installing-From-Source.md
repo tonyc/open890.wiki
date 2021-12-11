@@ -35,12 +35,13 @@ To check out the `develop` branch:
 
 [asdf](https://asdf-vm.com/) is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
 
-  * [Install asdf following these instructions](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies)
-
+[Install asdf following these instructions](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies)
 
 ## Build the app and run the local development server:
 
         make up
+
+Answer `Y` to any prompts that appear.
 
 This will install all of the required development tools (asdf plugins), compile erlang/elixir, install NodeJS, fetch application dependencies, compile the app, and start the server.
 
