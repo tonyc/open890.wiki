@@ -25,4 +25,4 @@ Elixir 1.11.3 (compiled with Erlang/OTP 21)
 
 If any of the commands are not found, you will need to follow the instructions for the various projects to add them to the system `$PATH`.
 
-Continue on from the [Compile the App](Installing-From-Source#compile-the-app) step on the wiki.
+Continue on from the [Build the apo](Installing-From-Source#build-the-app-and-run-the-local-development-server) step on the wiki.
