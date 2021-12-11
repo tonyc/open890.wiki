@@ -72,15 +72,15 @@ If you have incorrect versions installed, you may run into installation problems
 
 ## Compile the app
 
-First-time users may need to answer `Y` to a couple of prompts
-
     mix do deps.get, compile
 
-## Install Node/Yarn dependencies:
+First-time users may need to answer `Y` to a couple of prompts.
+
+## Install Node/Yarn dependencies
 
     yarn install --cwd assets/
 
-## Start your server:
+## Start your server
 
     mix phx.server
 
