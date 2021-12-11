@@ -8,11 +8,11 @@ in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/ins
 
   * Raspberry Pi users may need to install the following packages:
   
-        sudo apt -y install autoconf libssl-dev libncurses5-dev zip unzip
+        sudo apt -y install autoconf libssl-dev libncurses5-dev zip unzip git
 
   * Fedora Red Hat users will need to install the following packages:
 
-        sudo yum install autoconf openssl-devel ncurses-devel automake inotify-tools
+        sudo yum install autoconf openssl-devel ncurses-devel automake inotify-tools git
 
 ## Clone the repository
 
@@ -30,7 +30,6 @@ There are two main branches in the repository: `main` and `develop`
 To check out the `develop` branch:
 
         git checkout develop
-
 
 ## Installing Development Tools
 
