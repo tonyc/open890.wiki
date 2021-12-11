@@ -3,11 +3,6 @@ These instructions assume a basic knowledge of Linux/Unix and command-line tools
 open890 is currently supported under Linux, or Unix-like operating systems like MacOS. You can also follow these instructions
 in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/install-win10) installed - much of this project was written under WSL. If you are on Windows and **do not have WSL installed**, you can still compile the app. See [Developing on Windows](Developing-On-Windows) for more information.
 
-You will need Elixir (and thus, Erlang) installed, particularly if you are either developing features for open890, or using a non-binary (e.g. source) release.
-
-**It is very important to have the versions of the tools specified in `.tool-versions` installed, and that the correct version is given to you when you run the command.**
-
-Using a tool like [asdf](https://asdf-vm.com/) is recommended to manage the various versions of the development dependencies.
 
 ## Development Prerequsites
 
@@ -39,10 +34,10 @@ To check out the `develop` branch:
 
 ## Using asdf
 
-asdf is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
+[asdf](https://asdf-vm.com/) is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
 
   * [Install asdf](https://asdf-vm.com/)
-  * Install erlang, elixir and nodejs-related plugins
+  * Install required asdf plugins:
 
         asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
         asdf plugin-add elixir https://github.com/asdf-vm/asdf-elixir.git
@@ -70,19 +65,27 @@ asdf is a tool to manage installing specific versions of various programming lan
         $ node --version
         v14.15.4
 
-Please note that if you have incorrect versions installed, you may run into installation problems not covered by this guide.
+        $ yarn --version
+        1.22.11
 
-  
+
+If you have incorrect versions installed, you may run into installation problems not covered by this guide.
+
 ## Compile the app
 
-  * Install dependencies with `mix deps.get`. First-time users may need to answer `Y` to a couple of prompts
-  * Compile with `mix compile`
+First-time users may need to answer `Y` to a couple of prompts
+
+    $ mix do deps.get, compile
+
+## Install Node/Yarn dependencies:
+
+    $ yarn install --cwd assets/
 
 ## Start your server:
 
-* Run `mix phx.server`
+    $ mix phx.server
 
-Now you can visit [`http://localhost:4000`](http://localhost:4000) from your browser.
+You can now visit [`http://localhost:4000`](http://localhost:4000) from your browser.
 
 ## Stopping your server
 
