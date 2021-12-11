@@ -42,22 +42,33 @@ To check out the `develop` branch:
 asdf is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
 
   * [Install asdf](https://asdf-vm.com/)
-  * Install erlang, elixir and nodeJS plugins
+  * Install erlang, elixir and nodejs-related plugins
 
         asdf plugin add erlang https://github.com/asdf-vm/asdf-erlang.git
         asdf plugin-add elixir https://github.com/asdf-vm/asdf-elixir.git
+        asdf plugin-add nodejs https://github.com/asdf-vm/asdf-nodejs.git 
+        asdf plugin-add yarn
 
   * Install the specific versions listed in the `.tool-versions` file:
 
         asdf install
 
   * The Erlang install will take a very long time on a Raspberry Pi. You may also see scary-looking messages during the Erlang install that says something like "fop is missing" or "documentation cannot be built" - this is OK.       
-  * Once everything has installed, you should have the following versions installed (per .tool-versions):
+
+  * Once everything has installed, ensure you are running the same versions listed in the `.tool-versions` file. The versions listed below are just examples of output, but make sure the versions correspond with the `.tool-versions` file;
+
+        $ cat .tool-versions
+        elixir 1.12.3-otp-23
+        erlang 23.3.4.6
+        nodejs 14.15.4
+        yarn 1.22.11
 
         $ elixir --version
-        Erlang/OTP 23 ....
-        Elixir 1.11.3 ...
+        #...
+        Elixir 1.12.3 (compiled with Erlang/OTP 23)
 
+        $ node --version
+        v14.15.4
 
 Please note that if you have incorrect versions installed, you may run into installation problems not covered by this guide.
 
