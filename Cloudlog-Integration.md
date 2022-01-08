@@ -1,4 +1,4 @@
-Basic rig CAT integration with Cloudlog is possible. When enabled and operating, open890 will update a Cloudlog with the current operating frequency and mode.
+Basic rig CAT integration with Cloudlog is possible. When enabled and operating, open890 will update Cloudlog with the current operating frequency and mode.
 
 In general, approximately 1/2 second after the radio "settles", open890 will push frequency and mode information into Cloudlog.
 
