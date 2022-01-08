@@ -18,7 +18,7 @@ Sign into your Cloudlog instance. Once signed in click your callsign in the uppe
 
 Click "Create a read & write key"
 
-Copy and paste the new API key into the connection information.
+Copy and paste the new API key into the appropriate field on the Edit Connection screen in open890.
 
 ### Select Radio in Cloudlog & Verify Operation
 
