@@ -5,5 +5,6 @@
 
 # User Manual
 
-* [Macros](Macros) - How to set up and configure programmable macro buttons.
 * [Cloudlog Integration](Cloudlog-Integration) - Syncs the radio's frequency & mode to a Cloudlog instance.
+* [Keyboard Shortcuts](Keyboard-Shortcuts)
+* [Macros](Macros) - How to set up and configure programmable macro buttons.
