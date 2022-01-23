@@ -3,7 +3,7 @@
 * [Installing From Source](Installing-From-Source)
 * [Developing on Windows](Developing-On-Windows)
 
-# Running
+# User Manual
 
 * [Macros](Macros) - How to set up and configure programmable macro buttons.
 * [Cloudlog Integration](Cloudlog-Integration) - Syncs the radio's frequency & mode to a Cloudlog instance.
