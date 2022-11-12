@@ -6,7 +6,7 @@ in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/ins
 
 ## Development Prerequsites
 
-  * Raspberry Pi users may need to install the following packages:
+  * Ubuntu/Debian/Raspberry Pi users may need to install the following packages:
   
         sudo apt -y install autoconf libssl-dev libncurses5-dev zip unzip git
 
