@@ -14,6 +14,10 @@ in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/ins
 
         sudo yum install autoconf openssl-devel ncurses-devel automake inotify-tools git
 
+  * MacOS users are encouraged to use asdf via [Homebrew](https://brew.sh/) to manage various dependencies.
+
+        brew install coreutils automake autoconf openssl libyaml readline libxslt libtool
+
 ## Clone the repository
 
         git clone https://github.com/tonyc/open890.git
@@ -35,7 +39,7 @@ To check out the `develop` branch:
 
 [asdf](https://asdf-vm.com/) is a tool to manage installing specific versions of various programming languages and development tools. It is the recommended way to build open890 from source locally.
 
-[Install asdf following these instructions](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies)
+[Install asdf following these instructions](http://asdf-vm.com/guide/getting-started.html#_1-install-dependencies), or if you are using MacOS with Homebrew, you can simply use `brew install asdf`
 
 ## Build the app and run the local development server:
 
