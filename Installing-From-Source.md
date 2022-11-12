@@ -14,7 +14,7 @@ in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/ins
 
         sudo yum install autoconf openssl-devel ncurses-devel automake inotify-tools git
 
-  * MacOS users are encouraged to use `asdf` (see below) via [Homebrew](https://brew.sh/) to install the development dependencies:
+  * MacOS users are encouraged to use [Homebrew](https://brew.sh/) to install the development dependencies:
 
         brew install coreutils automake autoconf openssl libyaml readline libxslt libtool
 
