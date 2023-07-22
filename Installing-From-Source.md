@@ -16,7 +16,7 @@ in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/ins
 
   * MacOS users are encouraged to use [Homebrew](https://brew.sh/) to install the development dependencies:
 
-        brew install coreutils automake autoconf openssl libyaml readline libxslt libtool
+        brew install coreutils automake autoconf openssl libyaml readline libxslt libtool gpg
 
 ## Clone the repository
 
