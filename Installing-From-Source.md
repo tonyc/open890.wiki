@@ -23,17 +23,11 @@ in Windows 10 if you have [WSL](https://docs.microsoft.com/en-us/windows/wsl/ins
         git clone https://github.com/tonyc/open890.git
         cd open890
 
-## Optional: Check out the `develop` branch
+## Code branch conventions
 
-There are two main branches in the repository: `main` and `develop`
+`main` is, well, the main branch of development. The previous `develop` branch has been removed, and all development work will just land directly into `main`. As of August 2023, there are now separate branches for each release, e.g. `release-1.0.7`
 
-* `main` can be interpreted as "stable", but unreleased. Code that lands in main is next in line for a release. This is the default branch you get when cloning the repository.
-
-* `develop` should be considered "unstable". Things may break, things may change around rapidly, etc.
-
-To check out the `develop` branch:
-
-        git checkout develop
+* `main` should be interpreted as unstable and unreleased. All code that lands in main is next in line for a release. This is the default branch you get when cloning the repository.
 
 ## Installing Development Tools
 
