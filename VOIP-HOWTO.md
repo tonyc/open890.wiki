@@ -17,7 +17,7 @@ The easiest way around this is to use a VPN service like ZeroTier to establish a
 ### Audio Input Config
 
 1. Hold the `DATA` button to access the audio modulation menu in the TS-890.
-1. TX Method: `SEND/PTT` should have the Rear Audio input to `LAN`. 
+1. TX Method: `SEND/PTT` should have the `Rear` audio input set to `LAN`. 
 1. Ensure `DATA VOX` is OFF.
 1. Other settings can be kept as-is.
 
