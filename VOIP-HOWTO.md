@@ -17,7 +17,9 @@ The easiest way around this is to use a VPN service like ZeroTier to establish a
 ### Audio Input Config
 
 1. Hold the `DATA` button to access the audio modulation menu in the TS-890.
-1. TX Method: SEND/PTT should have the Rear Audio input to "LAN". Ensure DATA VOX is OFF. Other settings can be kept as-is.
+1. TX Method: `SEND/PTT` should have the Rear Audio input to `LAN`. 
+1. Ensure `DATA VOX` is OFF.
+1. Other settings can be kept as-is.
 
 It should look like this:
 
@@ -26,6 +28,13 @@ It should look like this:
 ## Computer Setup
 
 1. Plug in a microphone, and adjust the audio level to about mid-range in your OS.
+1. In open890, click the red "VOIP Mic: OFF" button at the top of the screen:
+![2023-12-22_712b](https://github.com/tonyc/open890/assets/10182/dffa6138-7f94-4013-ac99-3081694c69bd)
+1. You will be prompted by your browser for permission to access the microphone. Be sure to select the correct microphone device. If you have your TS-890 plugged into USB on the same computer running open890, it will show up as a device as well. Do not select `USB AUDIO CODEC`, as it will cause feedback.
 
-## Testing
+![2023-12-22_2519](https://github.com/tonyc/open890/assets/10182/f2cbb111-316d-4c30-a0f8-a0aed90ce729)
 
+
+
+
+## 
