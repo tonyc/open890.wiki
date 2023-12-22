@@ -2,7 +2,7 @@ open890 is able to not only stream audio from the radio to your browser, but als
 
 ## Technical Requirements
 
-* There must be an open network path on UDP port `60001` in **BOTH** directions, from the computer running open890, to the TS-890S, and vice-versa.
+* There must be an open network path on UDP port `60001` in **BOTH** directions, from the computer running open890 to the TS-890S, and vice-versa.
 
 On local networks, this is usually not a problem, but if you are using router-level port forwarding to access open890 on a home network while out on the road, there is a good chance that the reverse is not true - the RX audio UDP packets will likely not make it across whatever firewall you are behind (e.g. you are in a hotel on vacation)
 
