@@ -29,6 +29,7 @@ It should look like this:
 
 * Plug in a microphone, and adjust the audio level to about mid-range in your OS.
 * In open890, click the red "VOIP Mic: OFF" button at the top of the screen, and it will turn green. This button is effectively a mute toggle for your microphone:
+
 ![2023-12-22_712b](https://github.com/tonyc/open890/assets/10182/dffa6138-7f94-4013-ac99-3081694c69bd)
 
 * You will be prompted by your browser for permission to access the microphone: 
