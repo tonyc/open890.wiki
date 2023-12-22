@@ -40,7 +40,9 @@ It should look like this:
 
 You should be set to transmit audio now, but it's always good to check the audio levels. If you can, switch to a dummy load.
 
-Pressing SEND should put the radio into TX mode, and you should now see modulation while you speak into the mic. If it seems like the microphone levels are too high, you can either drop them further in your OS audio settings, or also make adjustments in the radio's KNS menu (`Menu -> KNS -> Config -> Audio Input Level`)
+Pressing SEND should put the radio into TX mode, and you should now see modulation while you speak into the mic. Pressing SEND a second time will stop transmission.
+
+If it seems like the microphone levels are too high, you can either drop them further in your OS audio settings, or also make adjustments in the radio's KNS menu (`Menu -> KNS -> Config -> Audio Input Level`)
 
 If you aren't getting any modulation while speaking, either the microphone levels are too low, or there is not a clear network path on UDP port 60001 from open890 to the radio.
 
