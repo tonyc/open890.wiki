@@ -2,6 +2,9 @@ open890 is able to not only stream audio from the radio to your browser, but als
 
 ## Technical Requirements
 
+* There must be an open network path on UDP port `60001` in **BOTH** directions, from the computer running open890, to the TS-890S, and vice-versa.
+
+
 ## Radio Setup
 
 ## Testing
